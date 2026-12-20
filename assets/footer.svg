@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="End of transmission">
+  <defs><linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#f97316" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient></defs>
+  <line x1="0" y1="35" x2="1200" y2="35" stroke="url(#l)" stroke-width="1.5"/>
+  <rect x="460.0" y="22" width="280" height="26" rx="13" fill="#0b0f17" stroke="#223049"/>
+  <text x="600.0" y="39.5" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="3" fill="#64748b">END OF TRANSMISSION<tspan fill="#22d3ee"> ▌<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.2s" repeatCount="indefinite"/></tspan></text>
+</svg>
